@@ -1,12 +1,12 @@
 ﻿<?xml version="1.0" encoding="utf-8"?>
-<ImportExportXml version="9.2.25065.200" SolutionPackageVersion="9.2" languagecode="1033" generatedBy="CrmLive" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" OrganizationVersion="9.2.25065.200" OrganizationSchemaType="Full" CRMServerServiceabilityVersion="9.2.25065.00200">
+<ImportExportXml version="9.2.25083.183" SolutionPackageVersion="9.2" languagecode="1033" generatedBy="CrmLive" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" OrganizationVersion="9.2.25083.183" OrganizationSchemaType="Full" CRMServerServiceabilityVersion="9.2.25083.00183">
   <SolutionManifest>
     <UniqueName>HealthcareSystemCN</UniqueName>
     <LocalizedNames>
       <LocalizedName description="HealthcareSystemCN" languagecode="1033" />
     </LocalizedNames>
     <Descriptions />
-    <Version>1.0.0.17</Version>
+    <Version>1.0.0.0</Version>
     <Managed>1</Managed>
     <Publisher>
       <UniqueName>iCSU</UniqueName>
@@ -81,6 +81,7 @@
       <RootComponent type="1" schemaName="icsu_vacationrequests" behavior="0" />
       <RootComponent type="62" schemaName="icsu_VacationRequest" behavior="0" />
       <RootComponent type="80" schemaName="icsu_VacationRequest" behavior="0" />
+      <RootComponent type="91" id="{8b229145-9e79-f011-b4cc-0017fa081926}" schemaName="pluginpoc, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null" behavior="0" />
     </RootComponents>
     <MissingDependencies>
       <MissingDependency>
@@ -89,7 +90,7 @@
       </MissingDependency>
       <MissingDependency>
         <Required type="SettingDefinition" displayName="AppChannel" solution="msdyn_AppFrameworkInfraExtensions (1.0.0.15)" id.uniquename="AppChannel">
-          <package appName="PowerAppsAppFramework Package" version="1.0.0.21">PowerAppsAppFramework_Anchor (1.0.0.21)</package>
+          <package appName="PowerAppsAppFramework Package" version="1.0.0.22">PowerAppsAppFramework_Anchor (1.0.0.22)</package>
         </Required>
         <Dependent type="AppSetting" displayName="parentappmoduleid.uniquename=icsu_VacationRequest,settingdefinitionid.uniquename=AppChannel" id.parentappmoduleid.uniquename="icsu_VacationRequest" id.settingdefinitionid.uniquename="AppChannel" />
       </MissingDependency>
